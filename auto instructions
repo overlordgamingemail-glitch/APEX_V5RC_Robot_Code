@@ -1,1 +1,5 @@
 If we must use an auto, use iteration 5-2 and use 1-2 as a backup. Use 2-1 as a template. DO NOT FORGET TO PUT EVERYTHING IN THE COMP TEMPLATE
+
+Dhruv - Agreed, but prototype auto_iter6-2 is present in code, and can score from any quadrent using data from the inertial sensor. If anybody has time, please try this auto out. It requires a preload. More details are in the README.md in the folder.
+Additionally, this is still in an empty template. For the competition, we must combine control_iter7-3-2 with either auto_iter6-2 or auto_iter5-2, leaving auto_iter1-2 as backup only to move the robot. These will occupy 6 slots, as there are 4 slots for auto_iter 6-2.
+Acorn should be in charge of this, as nobody else knows exactly how to transfer the files into a competition template.
